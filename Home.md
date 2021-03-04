@@ -10,7 +10,8 @@ Creating 5 separate text files and implementing the following tasks:
 * Find out the top10TF-IDF words for the n-gram based input
 
 ## b. Objective 
-The objective of this ICP is to measure that evaluates how relevant a word is to a document in a collection of documents.
+The objective of this ICP is to compute a weight to each word which signifies the importance of the word in the document and corpus.
+
 
 ## c. Design/ implementation (include screenshots with explanations)
 
