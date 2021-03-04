@@ -49,7 +49,7 @@ The objective of this ICP is to compute a weight to each word which signifies th
 ![](https://github.com/Yousefalmutairi91/KDM_ICP5/blob/main/screenshots/Screen%20Shot%209.png)
 
 ## d. Video link
-
+[https://drive.google.com/file/d/1PQQ717CGXvDNYDP3sXPUUmg8aTCspek2/view?usp=sharing](https://drive.google.com/file/d/1PQQ717CGXvDNYDP3sXPUUmg8aTCspek2/view?usp=sharing)
 
 ## e. Conclusion
 
